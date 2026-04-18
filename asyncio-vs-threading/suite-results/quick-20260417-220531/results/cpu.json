@@ -1,0 +1,124 @@
+{
+  "environment": {
+    "python": "3.11.14 (main, Feb 12 2026, 00:42:50) [Clang 21.1.4 ]",
+    "pid": 24908,
+    "platform": "Linux",
+    "ru_maxrss_kb": 55728
+  },
+  "runs": [
+    {
+      "model": "asyncio",
+      "workload": "cpu",
+      "concurrency": 10,
+      "operations": 300,
+      "repeat_index": 0,
+      "runtime_seconds": 1.0293626379998386,
+      "throughput_ops_per_second": 291.44247996306916,
+      "p50_ms": 3.2860100000107195,
+      "p95_ms": 4.421424149836639,
+      "p99_ms": 5.437607900025795,
+      "mean_ms": 3.413010560003992,
+      "peak_rss_mb": 43.5859375,
+      "cpu_percent": 103.94781785349466,
+      "voluntary_ctx_switches": 305,
+      "involuntary_ctx_switches": 2,
+      "python_version": "3.11.14"
+    },
+    {
+      "model": "threading",
+      "workload": "cpu",
+      "concurrency": 10,
+      "operations": 300,
+      "repeat_index": 0,
+      "runtime_seconds": 1.0087832789999993,
+      "throughput_ops_per_second": 297.38795858847715,
+      "p50_ms": 8.49357650008642,
+      "p95_ms": 109.07757160005076,
+      "p99_ms": 206.71726436999484,
+      "mean_ms": 30.74812708665983,
+      "peak_rss_mb": 46.09765625,
+      "cpu_percent": 105.07707870126191,
+      "voluntary_ctx_switches": 259,
+      "involuntary_ctx_switches": 0,
+      "python_version": "3.11.14"
+    },
+    {
+      "model": "asyncio",
+      "workload": "cpu",
+      "concurrency": 100,
+      "operations": 300,
+      "repeat_index": 0,
+      "runtime_seconds": 1.0063835969999673,
+      "throughput_ops_per_second": 298.0970684481553,
+      "p50_ms": 3.2112389999383595,
+      "p95_ms": 4.310925749973649,
+      "p99_ms": 5.220517599927915,
+      "mean_ms": 3.3351846999948975,
+      "peak_rss_mb": 44.140625,
+      "cpu_percent": 103.34031706202718,
+      "voluntary_ctx_switches": 297,
+      "involuntary_ctx_switches": 1,
+      "python_version": "3.11.14"
+    },
+    {
+      "model": "threading",
+      "workload": "cpu",
+      "concurrency": 100,
+      "operations": 300,
+      "repeat_index": 0,
+      "runtime_seconds": 1.0148737330000586,
+      "throughput_ops_per_second": 295.60327580178165,
+      "p50_ms": 8.170579499847008,
+      "p95_ms": 67.91287695009487,
+      "p99_ms": 108.85727259035758,
+      "mean_ms": 17.484834016668174,
+      "peak_rss_mb": 54.37890625,
+      "cpu_percent": 104.44649078329613,
+      "voluntary_ctx_switches": 178,
+      "involuntary_ctx_switches": 0,
+      "python_version": "3.11.14"
+    }
+  ],
+  "summary": [
+    {
+      "model": "asyncio",
+      "workload": "cpu",
+      "concurrency": 10,
+      "runs": 1,
+      "median_runtime_seconds": 1.0293626379998386,
+      "median_throughput_ops_per_second": 291.44247996306916,
+      "median_p95_ms": 4.421424149836639,
+      "median_peak_rss_mb": 43.5859375
+    },
+    {
+      "model": "asyncio",
+      "workload": "cpu",
+      "concurrency": 100,
+      "runs": 1,
+      "median_runtime_seconds": 1.0063835969999673,
+      "median_throughput_ops_per_second": 298.0970684481553,
+      "median_p95_ms": 4.310925749973649,
+      "median_peak_rss_mb": 44.140625
+    },
+    {
+      "model": "threading",
+      "workload": "cpu",
+      "concurrency": 10,
+      "runs": 1,
+      "median_runtime_seconds": 1.0087832789999993,
+      "median_throughput_ops_per_second": 297.38795858847715,
+      "median_p95_ms": 109.07757160005076,
+      "median_peak_rss_mb": 46.09765625
+    },
+    {
+      "model": "threading",
+      "workload": "cpu",
+      "concurrency": 100,
+      "runs": 1,
+      "median_runtime_seconds": 1.0148737330000586,
+      "median_throughput_ops_per_second": 295.60327580178165,
+      "median_p95_ms": 67.91287695009487,
+      "median_peak_rss_mb": 54.37890625
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[project]
+name = "asyncio-vs-threading"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.11,<4",
+    "matplotlib>=3.9,<4",
+    "psutil>=7,<8",
+    "requests>=2.32,<3",
+]

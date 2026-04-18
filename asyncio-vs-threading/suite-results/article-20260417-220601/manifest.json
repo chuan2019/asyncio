@@ -1,0 +1,28 @@
+{
+  "profile": "article",
+  "model": "both",
+  "workloads": [
+    "sleep",
+    "local-http",
+    "mixed-http",
+    "cpu"
+  ],
+  "results_dir": "suite-results/article-20260417-220601/results",
+  "plots_dir": "suite-results/article-20260417-220601/plots",
+  "csv_files": [
+    "suite-results/article-20260417-220601/results/sleep.csv",
+    "suite-results/article-20260417-220601/results/local-http.csv",
+    "suite-results/article-20260417-220601/results/mixed-http.csv",
+    "suite-results/article-20260417-220601/results/cpu.csv"
+  ],
+  "json_files": [
+    "suite-results/article-20260417-220601/results/sleep.json",
+    "suite-results/article-20260417-220601/results/local-http.json",
+    "suite-results/article-20260417-220601/results/mixed-http.json",
+    "suite-results/article-20260417-220601/results/cpu.json"
+  ],
+  "formats": [
+    "png",
+    "svg"
+  ]
+}

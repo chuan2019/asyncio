@@ -1,0 +1,28 @@
+{
+  "profile": "quick",
+  "model": "both",
+  "workloads": [
+    "sleep",
+    "local-http",
+    "mixed-http",
+    "cpu"
+  ],
+  "results_dir": "suite-results/quick-20260417-220531/results",
+  "plots_dir": "suite-results/quick-20260417-220531/plots",
+  "csv_files": [
+    "suite-results/quick-20260417-220531/results/sleep.csv",
+    "suite-results/quick-20260417-220531/results/local-http.csv",
+    "suite-results/quick-20260417-220531/results/mixed-http.csv",
+    "suite-results/quick-20260417-220531/results/cpu.csv"
+  ],
+  "json_files": [
+    "suite-results/quick-20260417-220531/results/sleep.json",
+    "suite-results/quick-20260417-220531/results/local-http.json",
+    "suite-results/quick-20260417-220531/results/mixed-http.json",
+    "suite-results/quick-20260417-220531/results/cpu.json"
+  ],
+  "formats": [
+    "png",
+    "svg"
+  ]
+}
